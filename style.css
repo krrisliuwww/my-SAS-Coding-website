@@ -1,0 +1,281 @@
+/* --- Global Reset and Variables (Soft Pink Estetik & Penuh) --- */
+:root {
+    /* Pink Muda yang Sangat Cerah (Latar Belakang Utama) */
+    --soft-pink: #FFF0F5; /* Floral White/Blush - Paling terang, sangat pink */
+    /* Pink Aksen yang Lucu dan Terang (Dominasi) */
+    --accent-pink: #FFC0CB; /* Light Pink - Untuk Hero Section & Aksen utama */
+    /* Pink Utama (CTA/Aksen Kuat) - Menarik dan Classy */
+    --main-pink: #F780A7; /* Medium Pink - Untuk menonjolkan elemen penting */
+    
+    /* Warna Teks yang Kontras namun Tetap Elegan (Maroon Muda) */
+    --text-color: #583344; 
+    /* Bayangan Soft Pink Transparan dan Cerah */
+    --shadow-color: rgba(255, 192, 203, 0.6); 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    /* FULL PINK */
+    background-color: var(--soft-pink); 
+    color: var(--text-color);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* --- Typography and Headings --- */
+h1 {
+    font-family: 'Playfair Display', serif; 
+    font-size: 3.8rem;
+    margin-bottom: 0.5em;
+    color: var(--main-pink); /* Judul Pink Mencolok */
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 2em;
+    color: var(--text-color);
+}
+
+h3 {
+    font-size: 1.5rem;
+    margin-top: 1em;
+}
+
+/* --- Utility Classes (Buttons) --- */
+.cta-button {
+    padding: 14px 30px;
+    font-weight: 600;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 8px var(--shadow-color);
+}
+
+.primary-cta {
+    background-color: var(--main-pink);
+    color: white;
+}
+
+.primary-cta:hover {
+    background-color: #ff9fb8; 
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px var(--shadow-color);
+}
+
+.secondary-cta {
+    background-color: white;
+    color: var(--main-pink);
+    border: 2px solid var(--main-pink);
+}
+
+.secondary-cta:hover {
+    background-color: var(--accent-pink);
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+    background-color: white; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: var(--main-pink);
+}
+
+.navbar a {
+    color: var(--text-color);
+    text-decoration: none;
+    margin-left: 30px;
+    font-weight: 400;
+    transition: color 0.2s;
+}
+
+.navbar a:hover {
+    color: var(--main-pink);
+}
+
+/* --- 1. Hero Section (Estetik & Pink) --- */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    min-height: 85vh;
+    padding: 50px 5%;
+    /* Area Paling Pink dan Menarik */
+    background-color: var(--accent-pink); 
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    margin-bottom: 40px;
+}
+
+.hero-image-placeholder {
+    position: relative;
+    width: 450px;
+    height: 450px;
+    background-color: white; 
+    border-radius: 60% 40% 50% 50% / 50% 50% 50% 50%; /* Bentuk Lucu */
+    box-shadow: 0 10px 40px var(--shadow-color);
+}
+
+.floating-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+    position: absolute;
+    animation: float 6s ease-in-out infinite; 
+}
+
+/* --- 2. Product Showcase --- */
+.collection-showcase {
+    padding: 80px 5%;
+    /* Latar Belakang Putih agar produk di Pink Card menonjol */
+    background-color: white; 
+}
+
+.product-grid {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.product-card {
+    /* Card Pink Muda */
+    background-color: var(--soft-pink); 
+    padding: 25px;
+    border-radius: 15px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px var(--shadow-color);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.price {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--main-pink);
+    margin: 15px 0;
+}
+
+/* --- 3. Unique Selling Proposition --- */
+.usp-section {
+    padding: 80px 5%;
+    text-align: center;
+    /* Latar Belakang Pink Muda (FULL PINK) */
+    background-color: var(--soft-pink);
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.feature-card {
+    max-width: 300px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    border: 1px solid var(--accent-pink);
+}
+
+.icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+/* --- Footer & Newsletter --- */
+.site-footer {
+    /* Footer Pink Kuat */
+    background-color: var(--main-pink);
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+.subscribe-form {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.email-input {
+    padding: 12px 20px;
+    width: 300px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+}
+
+.subscribe-btn {
+    /* Kontras dengan warna Maroon Muda */
+    background-color: var(--text-color); 
+    color: white;
+}
+
+.subscribe-btn:hover {
+    background-color: #311822;
+}
+
+/* --- Keyframe Animation (Lucu/Floating) --- */
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0); }
+}
+
+/* --- Media Queries for Responsiveness --- */
+@media (max-width: 1000px) {
+    h1 { font-size: 3rem; }
+    .hero-section { flex-direction: column; text-align: center; }
+    .hero-content { margin-bottom: 40px; }
+    .feature-container { flex-direction: column; }
+    .subscribe-form { flex-direction: column; }
+    .email-input { width: 80%; max-width: 300px; }
+}
